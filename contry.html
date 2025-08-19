@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Friend Group Expenses</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #f4f6f9;
+      margin: 0;
+      padding: 0;
+      color: #080C16;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: 50px auto;
+      background: #fff;
+      border-radius: 16px;
+      padding: 30px;
+      box-shadow: 0px 6px 15px rgba(0,0,0,0.1);
+    }
+
+    h1 {
+      text-align: center;
+      color: #0a2d84;
+      margin-bottom: 30px;
+      font-size: 28px;
+    }
+
+    .card {
+      background: #fafafa;
+      padding: 20px;
+      margin-bottom: 20px;
+      border-radius: 12px;
+      box-shadow: 0px 3px 8px rgba(0,0,0,0.08);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0px 6px 15px rgba(0,0,0,0.15);
+    }
+
+    .friend {
+      font-size: 18px;
+      font-weight: 600;
+      color: #080C16;
+    }
+
+    .due {
+      color: #e63946;
+      font-weight: bold;
+      font-size: 16px;
+    }
+
+    .receive {
+      color: #2a9d8f;
+      font-weight: bold;
+      font-size: 16px;
+    }
+
+    /* Button styling for consistency */
+    .action-btn {
+      margin-left: 15px;
+      padding: 6px 14px;
+      font-size: 14px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background 0.2s ease;
+    }
+
+    .pay-btn {
+      background: #e63946;
+      color: white;
+    }
+    .pay-btn:hover {
+      background: #c92d3c;
+    }
+
+    .receive-btn {
+      background: #2a9d8f;
+      color: white;
+    }
+    .receive-btn:hover {
+      background: #228073;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Group Expenses</h1>
+    
+    <div class="card">
+      <p class="friend">Rahul</p>
+      <div>
+        <span class="due">You owe ₹200</span>
+        <button class="action-btn pay-btn">Pay</button>
+      </div>
+    </div>
+    
+    <div class="card">
+      <p class="friend">Sneha</p>
+      <div>
+        <span class="receive">You will receive ₹150</span>
+        <button class="action-btn receive-btn">Remind</button>
+      </div>
+    </div>
+    
+    <div class="card">
+      <p class="friend">Arjun</p>
+      <div>
+        <span class="due">You owe ₹100</span>
+        <button class="action-btn pay-btn">Pay</button>
+      </div>
+    </div>
+    
+    <div class="card">
+      <p class="friend">Meera</p>
+      <div>
+        <span class="receive">You will receive ₹250</span>
+        <button class="action-btn receive-btn">Remind</button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
